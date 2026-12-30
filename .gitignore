@@ -1,0 +1,32 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE and Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Environment variables and secrets
+.env
+.env.local
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Dependencies and build outputs (Node.js & Python examples)
+node_modules/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info
+
+# Model checkpoints and datasets
+*.ckpt
+*.pt
+datasets/
